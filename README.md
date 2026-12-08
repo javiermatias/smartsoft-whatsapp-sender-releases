@@ -5,7 +5,18 @@ La aplicación instalada busca actualizaciones en este repositorio y se actualiz
 
 ## Descargar
 
-Entrá a **[Releases → la última versión](../../releases/latest)** y bajá el archivo para tu sistema:
+**Versión actual: 0.1.0 (beta)** — descarga directa:
+
+| Sistema | Descarga | Tamaño |
+|---|---|---|
+| Windows 10/11 (64 bits) | [smartsoft-whatsapp-sender-setup-0.1.0.exe](https://github.com/javiermatias/smartsoft-whatsapp-sender-releases/releases/download/v0.1.0/smartsoft-whatsapp-sender-setup-0.1.0.exe) | 131 MB |
+| Linux (cualquier distribución) | [smartsoft-whatsapp-sender-0.1.0-x86_64.AppImage](https://github.com/javiermatias/smartsoft-whatsapp-sender-releases/releases/download/v0.1.0/smartsoft-whatsapp-sender-0.1.0-x86_64.AppImage) | 142 MB |
+| Linux Debian/Ubuntu | [smartsoft-whatsapp-sender_0.1.0_amd64.deb](https://github.com/javiermatias/smartsoft-whatsapp-sender-releases/releases/download/v0.1.0/smartsoft-whatsapp-sender_0.1.0_amd64.deb) | 112 MB |
+
+Link que siempre muestra la última versión (para compartir):
+**https://github.com/javiermatias/smartsoft-whatsapp-sender-releases/releases/latest**
+
+Qué archivo elegir:
 
 | Sistema | Archivo | Se actualiza sola |
 |---|---|---|
